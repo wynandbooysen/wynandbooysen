@@ -1,4 +1,4 @@
-### Hi, I'm Wynand 👋
+### Hi, I'm Wynand (VEY-nund) 👋
 
 - 🔭 Principal Platform & Reliability Engineer in Adelaide, Australia
 - ☸️ I build Kubernetes platforms engineering teams can trust, on AWS, Azure and GCP
